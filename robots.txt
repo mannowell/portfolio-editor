@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/portfolio/
+
+Sitemap: https://rayanakaren.duckdns.org/sitemap.xml

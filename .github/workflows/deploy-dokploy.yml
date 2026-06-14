@@ -1,0 +1,27 @@
+# .github/workflows/deploy-dokploy.yml
+# Auto-deploy to Dokploy on push to main
+# Requires: DOKPLOY_HOST, DOKPLOY_TOKEN secrets in GitHub repo settings
+
+name: Deploy to Dokploy
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Deploy to Dokploy
+        uses: dokploy/github-action@v1
+        with:
+          host: ${{ secrets.DOKPLOY_HOST }}        # e.g. https://dokploy.seuvps.com
+          token: ${{ secrets.DOKPLOY_TOKEN }}      # API token from Dokploy UI
+          project: portfolio-editor
+          file: dokploy.yml
+          env: |
+            DOMAIN=portfolio.seudominio.com

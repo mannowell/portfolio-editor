@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0a0a0b"/>
+  <rect x="0" y="0" width="1200" height="630" fill="url(#bg-gradient)"/>
+  <defs>
+    <linearGradient id="bg-gradient" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1a0a0c"/>
+      <stop offset="50%" stop-color="#0a0a0b"/>
+      <stop offset="100%" stop-color="#0a0a1a"/>
+    </linearGradient>
+    <radialGradient id="accent-glow" cx="600" cy="315" r="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e85d75" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#e85d75" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#accent-glow)"/>
+  
+  <!-- Decorative elements -->
+  <circle cx="150" cy="100" r="80" fill="#e85d75" fill-opacity="0.08"/>
+  <circle cx="1050" cy="530" r="120" fill="#60a5fa" fill-opacity="0.06"/>
+  
+  <!-- Main content -->
+  <g font-family="system-ui, -apple-system, sans-serif" fill="white">
+    <text x="600" y="220" text-anchor="middle" font-size="20" font-weight="500" fill="#a1a1aa" letter-spacing="3" text-transform="uppercase">Professional Video &amp; Photo Editor</text>
+    
+    <text x="600" y="320" text-anchor="middle" font-size="56" font-weight="700" line-height="1.2">
+      <tspan x="600" dy="0">Transformando filmagens brutas</tspan>
+      <tspan x="600" dy="64" fill="#e85d75">em histórias que conectam</tspan>
+    </text>
+    
+    <text x="600" y="430" text-anchor="middle" font-size="20" fill="#71717a" font-weight="400">Reels • YouTube • Cursos Online • Conteúdo Corporativo</text>
+    
+    <g transform="translate(500, 480)">
+      <rect x="0" y="0" width="200" height="50" rx="25" fill="#e85d75"/>
+      <text x="100" y="33" text-anchor="middle" font-size="16" font-weight="600" fill="white">Ver Portfólio</text>
+    </g>
+    
+    <g transform="translate(720, 480)">
+      <rect x="0" y="0" width="200" height="50" rx="25" fill="none" stroke="#3a3a3e" stroke-width="2"/>
+      <text x="100" y="33" text-anchor="middle" font-size="16" font-weight="500" fill="#a1a1aa">Solicitar Orçamento</text>
+    </g>
+  </g>
+  
+  <!-- Bottom badges -->
+  <g font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#52525b">
+    <text x="600" y="580" text-anchor="middle">
+      <tspan fill="#e85d75">●</tspan> Disponível mundialmente
+      <tspan dx="40">·</tspan>
+      <tspan fill="#e85d75">●</tspan> Base Europeia (CET)
+      <tspan dx="40">·</tspan>
+      <tspan fill="#e85d75">●</tspan> PT/EN/ES
+    </text>
+  </g>
+  
+  <!-- Logo mark -->
+  <g transform="translate(1120, 20)">
+    <rect width="60" height="60" rx="12" fill="#e85d75"/>
+    <path d="M18 30h24M30 18v24" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  
+  <text x="1140" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="white" text-anchor="end">Rayana Oliveira</text>
+</svg>

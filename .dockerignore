@@ -1,0 +1,18 @@
+# .dockerignore — keep build context tiny
+.git
+.gitignore
+README.md
+Dockerfile
+dokploy.yml
+.dockerignore
+*.md
+*.log
+.DS_Store
+Thumbs.db
+.vscode
+.idea
+node_modules
+.env
+.env.*
+!.env.example
+deploy-dokploy.sh
