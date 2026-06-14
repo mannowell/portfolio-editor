@@ -1,6 +1,6 @@
-# Portfolio Editor - Site Profissional para Visto Nômade Digital
+# Portfolio Editor - Site Profissional
 
-Um portfolio **multilíngue (PT/EN), responsivo e otimizado** para editora de vídeo/foto brasileira baseada em Portugal, aplicando para visto de nômade digital na Espanha.
+Um portfolio **multilíngue (PT/EN), responsivo e otimizado** para editora de vídeo/foto.
 
 ## Estrutura do Projeto
 
