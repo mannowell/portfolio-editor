@@ -173,7 +173,6 @@
       'about.edu3.inst': 'Clients: EUA, UK, DE, FR, NL, CA, BR',
       'about.location': '📍 Base: Portugal / Europa (CET)',
       'about.availability': '🟢 Disponível para novos projetos',
-      'about.visa': '🇪🇸 Visto Nômade Digital em processo',
 
       // Testimonials
       'testimonials.title': 'O que Dizem os Clientes',
@@ -260,7 +259,7 @@
       'footer.nav.terms': 'Termos',
       'footer.nav.cookies': 'Cookies',
       'footer.copyright': '© 2025 Rayana Oliveira — Todos os direitos reservados. Feito com dedicação para clientes globais.',
-      'footer.visa': '🇧🇷 Brasileira · 🇵🇹 Residente Portugal · 🇪🇸 Visto Nômade Digital em processo — Disponível para contratos internacionais',
+      'footer.location': '🇧🇷 Brasileira · 🇵🇹 Base em Portugal — Disponível para projetos internacionais',
 
       // Accessibility
       'a11y.skip': 'Pular para conteúdo principal'
@@ -404,7 +403,6 @@
       'about.edu3.inst': 'Clients: US, UK, DE, FR, NL, CA, BR',
       'about.location': '📍 Based: Portugal / Europe (CET)',
       'about.availability': '🟢 Available for new projects',
-      'about.visa': '🇪🇸 Digital Nomad Visa in process',
 
       // Testimonials
       'testimonials.title': 'What Clients Say',
@@ -490,8 +488,8 @@
       'footer.nav.privacy': 'Privacy',
       'footer.nav.terms': 'Terms',
       'footer.nav.cookies': 'Cookies',
-      'footer.copyright': '© 2025 Rayana Oliveira — All rights reserved. Made with dedication for global clients.',
-      'footer.visa': '🇧🇷 Brazilian · 🇵🇹 Portugal Resident · 🇪🇸 Digital Nomad Visa in process — Available for international contracts',
+      'footer.copyright': '© 2025 Rayana Oliveira — All rights reserved. Crafted with dedication for global clients.',
+      'footer.location': '🇧🇷 Brazilian · 🇵🇹 Based in Portugal — Available for international projects',
 
       // Accessibility
       'a11y.skip': 'Skip to main content'
